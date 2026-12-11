@@ -22,6 +22,9 @@ const DashboardPage = lazy(() => import('@/pages/DashboardPage'));
 const AdminPage = lazy(() => import('@/pages/AdminPage'));
 const LoginPage = lazy(() => import('@/pages/LoginPage'));
 const SignupPage = lazy(() => import('@/pages/SignupPage'));
+const DesignSystemShowcase = lazy(() =>
+  import('@/pages/DesignSystemShowcase').then(({ DesignSystemShowcase: page }) => ({ default: page }))
+);
 
 export const App: React.FC = () => (
   <ThemeProvider>
@@ -52,6 +55,7 @@ export const App: React.FC = () => (
               <Route path="/admin" element={<AdminPage />} />
               <Route path="/login" element={<LoginPage />} />
               <Route path="/signup" element={<SignupPage />} />
+              <Route path="/design-system" element={<DesignSystemShowcase />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>
