@@ -57,6 +57,24 @@
   --shadow-glass: 0 20px 45px rgba(15, 23, 42, 0.1);
 }
 
+.committee-feature-panel {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.97), rgba(23, 37, 84, 0.92) 58%, rgba(69, 39, 20, 0.78));
+  border-color: rgba(245, 158, 11, 0.25);
+}
+
+.committee-directory-panel {
+  background: rgba(2, 6, 23, 0.28);
+}
+
+[data-theme='light'] .committee-feature-panel {
+  background: linear-gradient(135deg, #ffffff 0%, #eff6ff 60%, #fffbeb 100%);
+  border-color: rgba(180, 83, 9, 0.24);
+}
+
+[data-theme='light'] .committee-directory-panel {
+  background: rgba(226, 232, 240, 0.62);
+}
+
 [data-theme='light'] input,
 [data-theme='light'] select,
 [data-theme='light'] textarea {
