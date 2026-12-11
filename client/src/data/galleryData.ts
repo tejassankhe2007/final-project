@@ -1,0 +1,195 @@
+export type GalleryCategory = 'all' | 'talks' | 'battles' | 'videos' | 'workshops';
+
+export interface GalleryItem {
+  id: string;
+  type: 'image' | 'video';
+  src: string;
+  category: Exclude<GalleryCategory, 'all'>;
+  tag: string;
+  title: string;
+  desc: string;
+}
+
+export const GALLERY_FILTERS: { id: GalleryCategory; label: string }[] = [
+  { id: 'all', label: 'All Moments (19)' },
+  { id: 'talks', label: 'Leader Talks' },
+  { id: 'battles', label: 'Debates & Battles' },
+  { id: 'videos', label: 'Reels & Clips' },
+  { id: 'workshops', label: 'Workshops & Meetups' },
+];
+
+const MEDIA_BASE = '/';
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: 'mock_press_samay',
+    type: 'video',
+    src: `${MEDIA_BASE}assets/gallery/mock_press_samay.mp4`,
+    category: 'videos',
+    tag: 'Reels & Clips',
+    title: 'Mock Press: Samay Raina Simulation',
+    desc: 'A highly entertaining mock press session demonstrating confident humor, body language, and spontaneous speech skills.',
+  },
+  {
+    id: 'mock_press_rahul',
+    type: 'video',
+    src: `${MEDIA_BASE}assets/gallery/mock_press_rahul.mp4`,
+    category: 'videos',
+    tag: 'Reels & Clips',
+    title: 'Mock Press: Rahul Gandhi Simulation',
+    desc: 'An incredible mock press event where student builders roleplay press conferences under intense cross-examination.',
+  },
+  {
+    id: 'jam_reel_1',
+    type: 'video',
+    src: `${MEDIA_BASE}assets/gallery/jam_reel_1.mp4`,
+    category: 'videos',
+    tag: 'Reels & Clips',
+    title: 'Reel: JAM 2.0 Speaking Clash',
+    desc: 'High-energy visual recap of student builders crushing stage anxiety in 60-second impromptu games.',
+  },
+  {
+    id: 'jam_reel_2',
+    type: 'video',
+    src: `${MEDIA_BASE}assets/gallery/jam_reel_2.mp4`,
+    category: 'videos',
+    tag: 'Reels & Clips',
+    title: 'Reel 2: JAM 2.0 Speaking Clash',
+    desc: 'Fast-paced Just A Minute (JAM) rounds showcasing rapid upskilling and stage presence.',
+  },
+  {
+    id: 'inspire_agam',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/inspire_agam.png`,
+    category: 'talks',
+    tag: 'Leader Talks',
+    title: 'Inspire Talk: Agam Agarwal',
+    desc: 'Tech Lead Agam Agarwal shares keys to scaling operations and cracking software mastermind frameworks.',
+  },
+  {
+    id: 'inspire_rajeev',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/inspire_rajeev.png`,
+    category: 'talks',
+    tag: 'Leader Talks',
+    title: 'Inspire Talk: Rajeev Tiwari',
+    desc: 'VP-level strategic insights on leading teams, driving execution, and launching soft-skill growth hubs.',
+  },
+  {
+    id: 'cfa_talk',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/cfa_talk.png`,
+    category: 'talks',
+    tag: 'Leader Talks',
+    title: 'Leader Talk: CA & CFA Elite',
+    desc: 'An open masterclass exploring operational rigor and structured corporate problem-solving across every stream.',
+  },
+  {
+    id: 'volvo_talk',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/volvo_talk.png`,
+    category: 'talks',
+    tag: 'Leader Talks',
+    title: 'Leader Talk: HR Lead, Volvo India',
+    desc: 'Deep dive into recruitment psychology, resume casing reviews, and building corporate communication value.',
+  },
+  {
+    id: 'paytm_talk',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/paytm_talk.png`,
+    category: 'talks',
+    tag: 'Leader Talks',
+    title: 'Leader Talk: VP, Paytm',
+    desc: 'Tech operations, scaling customer products, and starting up as early-stage Gen-Z builders.',
+  },
+  {
+    id: 'darpan_talk',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/darpan_talk.png`,
+    category: 'talks',
+    tag: 'Leader Talks',
+    title: 'Leader Talk: Darpan Vashishtha',
+    desc: 'Corporate career blueprints, imposter syndrome elimination, and structured personal branding strategies.',
+  },
+  {
+    id: 'bain_talk',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/bain_talk.png`,
+    category: 'talks',
+    tag: 'Leader Talks',
+    title: 'Leader Talk: VP, Bain & Company',
+    desc: 'Case interview frameworks, casing essentials, and operations mastery from a consulting leader.',
+  },
+  {
+    id: 'speaking_battle_intense',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/speaking_battle_intense.png`,
+    category: 'battles',
+    tag: 'Debates & Battles',
+    title: 'Intense Speaking Battle',
+    desc: 'A high-energy impromptu debating tournament designed to help students eliminate speaking anxiety.',
+  },
+  {
+    id: 'speaking_battle',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/speaking_battle.png`,
+    category: 'battles',
+    tag: 'Debates & Battles',
+    title: 'Weekly Speaking Battle',
+    desc: "Weekend active showcases where builders practice impromptu debates under Mrs. Shweta Shukla's coaching.",
+  },
+  {
+    id: 'orators_arena',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/orators_arena.png`,
+    category: 'battles',
+    tag: 'Debates & Battles',
+    title: "The Orator's Arena Tournament",
+    desc: 'Public speaking battles structured with dynamic topics and peer-evaluated scoring feedback.',
+  },
+  {
+    id: 'turncoat',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/turncoat.png`,
+    category: 'battles',
+    tag: 'Debates & Battles',
+    title: 'Turncoat Debate Challenge',
+    desc: 'Impromptu turncoat round practice to boost mental agility and conquer stage fear in 3 days.',
+  },
+  {
+    id: 'hustle_market',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/hustle_market.png`,
+    category: 'workshops',
+    tag: 'Workshops & Meetups',
+    title: 'Hustle & Market Masterclass',
+    desc: 'Interactive marketing strategies, brand cases, and collaborative startup ideation check sheets.',
+  },
+  {
+    id: 'cv_review',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/cv_review.png`,
+    category: 'workshops',
+    tag: 'Workshops & Meetups',
+    title: 'CV Review & Mock Interviews',
+    desc: 'One-on-one resume feedback directories and casing nutrients to unlock top-tier roles.',
+  },
+  {
+    id: 'meetup_bangalore',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/meetup_bangalore.png`,
+    category: 'workshops',
+    tag: 'Workshops & Meetups',
+    title: 'Professional Meetup Bangalore',
+    desc: 'Offline city networking mixer bringing students and professionals from every stream together in Bangalore.',
+  },
+  {
+    id: 'startup_scaleup',
+    type: 'image',
+    src: `${MEDIA_BASE}assets/gallery/startup_scaleup.png`,
+    category: 'workshops',
+    tag: 'Workshops & Meetups',
+    title: 'StartUp to ScaleUp: Satya Mehta',
+    desc: 'Founding operations checklists, minimum viable products, and pitch frameworks for early-stage builders.',
+  },
+];

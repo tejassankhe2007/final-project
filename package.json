@@ -1,0 +1,18 @@
+{
+  "name": "interactup-3d-campus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "InteractUp — Futuristic 3D Digital Campus & Global Community Platform",
+  "scripts": {
+    "install:all": "npm --prefix client install && npm --prefix server install",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "dev": "node -e \"const cp=require('child_process'); cp.spawn('npm',['--prefix','server','run','dev'],{stdio:'inherit',shell:true}); cp.spawn('npm',['--prefix','client','run','dev'],{stdio:'inherit',shell:true});\"",
+    "typecheck": "npm --prefix client run typecheck && npm --prefix server run typecheck",
+    "build:client": "npm --prefix client run build",
+    "build:server": "npm --prefix server run build",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "start": "npm --prefix server run start",
+    "test": "npm --prefix server run test"
+  }
+}
