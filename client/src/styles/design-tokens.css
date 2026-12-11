@@ -35,9 +35,9 @@
   --bg-surface-strong: rgba(255, 255, 255, 0.94);
   --bg-glass-hover: rgba(248, 250, 252, 0.95);
 
-  --text-primary: #0f172a;
-  --text-secondary: #334155;
-  --text-muted: #64748b;
+  --text-primary: #111827;
+  --text-secondary: #293548;
+  --text-muted: #526176;
 
   --border-glass: rgba(15, 23, 42, 0.12);
   --border-glow: rgba(59, 130, 246, 0.48);
@@ -81,6 +81,38 @@
   color: #0f172a !important;
   background-color: #fff !important;
 }
+
+/* Darken decorative utility text on light surfaces while preserving white text on dark buttons. */
+[data-theme='light'] [class*='text-slate-1'],
+[data-theme='light'] [class*='text-slate-2'] { color: var(--text-secondary) !important; }
+[data-theme='light'] [class*='text-cyan-'],
+[data-theme='light'] [class*='text-sky-'] { color: #0e7490 !important; }
+[data-theme='light'] [class*='text-amber-'],
+[data-theme='light'] [class*='text-yellow-'],
+[data-theme='light'] [class*='text-orange-'] { color: #92400e !important; }
+[data-theme='light'] [class*='text-blue-'] { color: #1d4ed8 !important; }
+[data-theme='light'] [class*='text-violet-'],
+[data-theme='light'] [class*='text-purple-'],
+[data-theme='light'] [class*='text-indigo-'] { color: #6d28d9 !important; }
+[data-theme='light'] [class*='text-emerald-'],
+[data-theme='light'] [class*='text-green-'] { color: #047857 !important; }
+[data-theme='light'] [class*='text-rose-'],
+[data-theme='light'] [class*='text-red-'],
+[data-theme='light'] [class*='text-pink-'] { color: #be123c !important; }
+[data-theme='light'] [class*='text-fuchsia-'] { color: #a21caf !important; }
+
+[data-theme='light'] [class~='bg-slate-950'],
+[data-theme='light'] [class~='bg-slate-950/90'],
+[data-theme='light'] [class~='bg-slate-950/80'],
+[data-theme='light'] [class~='bg-slate-950/75'],
+[data-theme='light'] [class~='bg-slate-950/70'],
+[data-theme='light'] [class~='bg-slate-950/60'],
+[data-theme='light'] [class~='bg-slate-950/40'] {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+}
+
+[data-theme='light'] [class~='bg-slate-900'] { background-color: #cbd5e1 !important; }
+[data-theme='light'] [class~='bg-slate-950/90'][class~='text-white'] { color: #0f172a !important; }
 
 [data-theme='light'] input::placeholder,
 [data-theme='light'] textarea::placeholder {
